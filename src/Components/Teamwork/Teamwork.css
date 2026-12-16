@@ -1,0 +1,34 @@
+.teamwork__section__container{
+    max-width: 1200px;
+    margin: 100px auto 0px auto;
+}
+
+/* One row spanning the full content width; photos share one height
+   and keep their original shape (flex share set from each photo's ratio) */
+.teamwork__gallery{
+    display: flex;
+    gap: 1rem;
+}
+
+.teamwork__item{
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.teamwork__image{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+@media (max-width: 767px) {
+    .teamwork__section__container{
+        margin-top: 50px;
+        padding: 0px 40px;
+    }
+
+    .teamwork__gallery{
+        gap: .5rem;
+    }
+}
