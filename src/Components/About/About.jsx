@@ -1,18 +1,22 @@
 import React from 'react'
 import './About.css'
 import useScrollReveal from '../../Hooks/useScrollReveal'
-import html from '../../Assets/Skills/html.png'
-import css from '../../Assets/Skills/css.png'
-import js from '../../Assets/Skills/javascript.png'
+// import html from '../../Assets/Skills/html.png'
+// import css from '../../Assets/Skills/css.png'
+// import js from '../../Assets/Skills/javascript.png'
 import php from '../../Assets/Skills/php.png'
 import java from '../../Assets/Skills/java.png'
 import wp from '../../Assets/Skills/wp.png'
 import oracle from '../../Assets/Skills/oracle.png'
 import reactjs from '../../Assets/Skills/react.png'
 import nodejs from '../../Assets/Skills/node.png'
-import expressjs from '../../Assets/Skills/express.png'
+// import expressjs from '../../Assets/Skills/express.png'
 import mysql from '../../Assets/Skills/mysql.png'
 import git from '../../Assets/Skills/git.png'
+import accounting from '../../Assets/Skills/accounting.png'
+import otbiReporting from '../../Assets/Skills/otbi-reporting.png'
+import msOffice from '../../Assets/Skills/ms-office.png'
+import database from '../../Assets/Skills/database.png'
 
 const About = () => {
 
@@ -42,6 +46,31 @@ const About = () => {
                   <img src={oracle} alt="" />
                   <p>Oracle ERP</p>
                 </div>
+              <div className="skill">
+                  <img src={accounting} alt="" />
+                  <p>Accounting</p>
+              </div>
+              <div className="skill">
+                  <img src={otbiReporting} alt="" />
+                  <p>OTBI Reporting</p>
+              </div>
+              <div className="skill">
+                  <img src={msOffice} alt="" />
+                  <p>MS Office</p>
+              </div>
+              <div className="skill">
+                  <img src={database} alt="" />
+                  <p>Database</p>
+              </div>
+              <div className="skill">
+                  <img src={mysql} alt="" />
+                  <p>MySql</p>
+                </div>
+                <div className="skill">
+                  <img src={git} alt="" />
+                  <p>Git</p>
+                </div>
+                {/* Hidden for now
                 <div className="skill">
                   <img src={html} alt="" />
                   <p>HTML</p>
@@ -54,6 +83,7 @@ const About = () => {
                   <img src={js} alt="" />
                   <p>JavaScript</p>
                 </div>
+                */}
                 <div className="skill">
                   <img src={php} alt="" />
                   <p>Php</p>
@@ -67,10 +97,6 @@ const About = () => {
                   <p>WordPress</p>
                 </div>
                 <div className="skill">
-                  <img src={mysql} alt="" />
-                  <p>MySql</p>
-                </div>
-                <div className="skill">
                   <img src={reactjs} alt="" />
                   <p>ReactJs</p>
                 </div>
@@ -78,14 +104,12 @@ const About = () => {
                   <img src={nodejs} alt="" />
                   <p>NodeJs</p>
                 </div>
+                {/* Hidden for now
                 <div className="skill">
                   <img src={expressjs} alt="" />
                   <p>ExpressJs</p>
                 </div>
-                <div className="skill">
-                  <img src={git} alt="" />
-                  <p>Git</p>
-                </div>
+                */}
               </div>
                 {/* <p>Skills</p>
                 <p>HTML</p>
