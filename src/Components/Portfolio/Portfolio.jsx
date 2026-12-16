@@ -24,7 +24,7 @@ const Portfolio = () => {
     const [showingAll, setShowingAll] = useState(false);
 
     const portfolios = [
-        { image: image10, appName:"RareRoam Travel Photography", link: "https:/rareroam.com" },
+        { image: image10, appName:"RareRoam Travel Photography", link: "https://rareroam.com" },
         { image: image2, appName:"Tic Tac Toe Game", link: "https://github.com/LakmalSenevirathna/Tic-Tac-Toe-Game-in-React-Js" },
         { image: image7, appName:"Travel Website", link: "https://github.com/LakmalSenevirathna/Travel-Website" },
         { image: image8, appName:"Photography Landing Page", link: "https://github.com/LakmalSenevirathna/Photography-Landing-Page" },
